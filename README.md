@@ -1,2 +1,2 @@
 # Shing-hulls-minecraft
-app to make a hull for minecraft
+app to make a ship hull for minecraft
